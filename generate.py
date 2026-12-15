@@ -1,6 +1,3 @@
-"""Builds the pixel-square profile assets. Run: python generate.py
-Uses real GitHub data when GH_TOKEN is set, otherwise sample data.
-Put your photo at photo.jpg for the pixel portrait."""
 import os, json, random, urllib.request, datetime, pathlib
 
 USER = "whoizvanya"
@@ -65,7 +62,7 @@ def portrait_svg():
     vals = None
     try:
         from PIL import Image, ImageOps
-        im = ImageOps.fit(Image.open("photo.jpg").convert("L"), (W, H))
+        im = ImageOps.fit(Image.open("IMG_0555.jpg").convert("L"), (W, H))
         im = ImageOps.autocontrast(im, cutoff=2)
         vals = [[im.getpixel((x, y))/255 for x in range(W)] for y in range(H)]
     except Exception:
