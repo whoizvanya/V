@@ -28,7 +28,7 @@
 
 ### `projects` <sub>gh repo list --pinned</sub>
 
-> Pin your best repos on your profile, they show up right below this README.
+>whoizvanya.
 
 ### `contact`
 
