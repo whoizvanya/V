@@ -3,7 +3,7 @@
 
 <br clear="all"/>
 
-### `about` <sub>git log --graph</sub>
+### `about` 
 
 ```
 * 0c7cb47 (HEAD -> main) editing videos, building websites, designing graphics
@@ -12,7 +12,7 @@
 * 52965e8 init: video editor, coder & graphic designer
 ```
 
-### `stack` <sub>ls ~/stack | wc -l</sub>
+### `stack` 
 
 <p>
   <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,python,git,figma,ae,pr,ps,ai&theme=dark" />
@@ -26,7 +26,7 @@
 
 <img src="assets/streak.svg" />
 
-### `projects` <sub>gh repo list --pinned</sub>
+### `projects` 
 
 >whoizvanya.
 
